@@ -31,31 +31,19 @@ const Home = () => {
       <div className="mx-auto flex w-full max-w-6xl flex-col-reverse items-center justify-between gap-10 md:flex-row md:gap-12">
         <div className="flex w-full max-w-2xl flex-col gap-7">
           <div className="flex items-center gap-5 text-slate-200">
-            {socialProfiles.map(({ name, href, Icon }) =>
-              href ? (
-                <a
-                  key={name}
-                  href={href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={`${name} profile`}
-                  title={name}
-                  className="transition-colors hover:text-yellow-300"
-                >
-                  <Icon size={27} />
-                </a>
-              ) : (
-                <span
-                  key={name}
-                  role="img"
-                  aria-label={`${name} link not added`}
-                  title={`Add your ${name} URL in profileUrls`}
-                  className="text-slate-500"
-                >
-                  <Icon size={27} />
-                </span>
-              ),
-            )}
+            {socialProfiles.map(({ name, href, Icon }) => (
+              <a
+                key={name}
+                href={href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${name} profile`}
+                title={name}
+                className="transition-colors hover:text-yellow-300"
+              >
+                <Icon size={27} />
+              </a>
+            ))}
           </div>
 
           <div>
