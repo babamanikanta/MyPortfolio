@@ -1,65 +1,59 @@
 const skillsData = [
   {
-    category: "Programming Languages",
+    category: "Programming",
     skills: [
-      { name: "JavaScript", percent: 95, icon: "devicon-javascript-plain colored" },
-      { name: "Python", percent: 70, icon: "devicon-python-plain colored" },
-      { name: "R", percent: 65, icon: "devicon-rstudio-plain colored" },
-      { name: "SQL", percent: 90, icon: "devicon-mysql-plain colored" },
-      { name: "Java", percent: 50, icon: "devicon-java-plain colored" },
+      { name: "Python", percent: 85, icon: "devicon-python-plain colored" },
       { name: "C++", percent: 70, icon: "devicon-cplusplus-plain colored" },
-      { name: "C", percent: 70, icon: "devicon-c-plain colored" },
-      { name: "Apache Spark", percent: 65, icon: "devicon-apachespark-original colored" },
+      { name: "SQL", percent: 85, icon: "devicon-mysql-plain colored" },
     ],
   },
-
   {
-    category: "Data Tools & Platforms",
+    category: "Software Engineering",
     skills: [
-      { name: "Excel", percent: 85, icon: "fa-solid fa-file-excel text-green-400" },
-      { name: "Tableau", percent: 80, icon: "fas fa-chart-pie text-purple-400" },
-      { name: "Power BI", percent: 85, icon: "fa-solid fa-chart-column text-yellow-400" },
-      { name: "MySQL", percent: 90, icon: "devicon-mysql-plain colored" },
+      { name: "Object-Oriented Programming", percent: 75, icon: "devicon-java-plain colored" },
+      { name: "SDLC", percent: 70, icon: "devicon-git-plain colored" },
+      { name: "File Handling", percent: 75, icon: "devicon-json-plain colored" },
     ],
   },
-
   {
-    category: "Big Data & Processing",
+    category: "Data Analysis",
     skills: [
-      { name: "Hadoop", percent: 70, icon: "devicon-hadoop-plain colored" },
-      { name: "Hive", percent: 65, icon: "devicon-apache-plain colored" },
-      { name: "HBase", percent: 65, icon: "devicon-apache-plain colored" },
-      { name: "Apache Pig", percent: 50, icon: "devicon-apache-plain colored" },
-      { name: "Scala", percent: 50, icon: "devicon-scala-plain colored" },
+      { name: "NumPy", percent: 75, icon: "devicon-python-plain colored" },
+      { name: "Pandas", percent: 75, icon: "devicon-python-plain colored" },
+      { name: "Microsoft Excel", percent: 85, icon: "devicon-microsoftoffice-plain colored" },
     ],
   },
-
   {
-    category: "Web Technologies",
+    category: "Machine Learning",
     skills: [
-      { name: "HTML", percent: 90, icon: "devicon-html5-plain colored" },
-      { name: "CSS", percent: 85, icon: "devicon-css3-plain colored" },
-      { name: "React.js", percent: 90, icon: "devicon-react-original colored" },
-      { name: "Tailwind CSS", percent: 85, icon: "devicon-tailwindcss-plain colored" },
+      { name: "Supervised Learning", percent: 75, icon: "devicon-python-plain colored" },
+      { name: "Data Preprocessing", percent: 75, icon: "devicon-python-plain colored" },
+      { name: "Decision Trees", percent: 75, icon: "devicon-python-plain colored" },
     ],
   },
-
   {
-    category: "Digital Analytics",
+    category: "Generative AI",
     skills: [
-      { name: "Google Analytics", percent: 70, icon: "fa-brands fa-google text-blue-400" },
-      { name: "SEO", percent: 75, icon: "fa-solid fa-magnifying-glass-chart text-purple-400" },
-      { name: "Campaign Management", percent: 70, icon: "fa-solid fa-bullhorn text-orange-400" },
-      { name: "Google Ads", percent: 55, icon: "fa-brands fa-google text-green-400" },
+      { name: "LangChain", percent: 75, icon: "devicon-python-plain colored" },
+      { name: "Prompt Templates", percent: 80, icon: "devicon-python-plain colored" },
+      { name: "Pydantic", percent: 75, icon: "devicon-python-plain colored" },
+      { name: "Gemini API", percent: 75, icon: "devicon-google-plain colored" },
     ],
   },
-
   {
-    category: "Soft Skills",
+    category: "Data Visualization",
     skills: [
-      { name: "Problem Solving", percent: 90, icon: "fa-solid fa-brain text-pink-400" },
-      { name: "Analytical Thinking", percent: 85, icon: "fa-solid fa-chart-line text-indigo-400" },
-      { name: "Time Management", percent: 80, icon: "fa-solid fa-clock text-cyan-400" },
+      { name: "Power BI", percent: 85, icon: "devicon-microsoftoffice-plain colored" },
+      { name: "Tableau", percent: 80, icon: "devicon-tableau-plain colored" },
+    ],
+  },
+  {
+    category: "Tools",
+    skills: [
+      { name: "Git", percent: 75, icon: "devicon-git-plain colored" },
+      { name: "Postman", percent: 70, icon: "devicon-postman-plain colored" },
+      { name: "VS Code", percent: 85, icon: "devicon-vscode-plain colored" },
+      { name: "Linux (Basics)", percent: 55, icon: "devicon-linux-plain colored" },
     ],
   },
 ];

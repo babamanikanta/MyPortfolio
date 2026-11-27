@@ -1,15 +1,16 @@
 const SkillCard = ({ skill }) => {
-  //   const Icon = skill.icon;
-
   return (
-    <div className="w-40 h-40 bg-slate-900 rounded-2xl flex flex-col items-center justify-center shadow-md hover:scale-105 transition">
-      <div className="relative w-20 h-20 flex items-center justify-center">
-        {/* Progress Circle */}
-        <svg className="absolute top-0 left-0" width="80" height="80">
-          {/* Background circle */}
+    <article className="flex min-h-44 flex-col items-center justify-center gap-2 rounded-2xl border border-slate-700 bg-slate-900 p-4 text-center shadow-md transition duration-300 hover:-translate-y-1 hover:scale-[1.02] hover:border-violet-400/60 hover:shadow-lg hover:shadow-violet-950/30">
+      <div className="relative flex h-20 w-20 items-center justify-center">
+        <svg
+          className="-rotate-90"
+          width="80"
+          height="80"
+          viewBox="0 0 80 80"
+          role="img"
+          aria-label={`${skill.name}: ${skill.percent}%`}
+        >
           <circle cx="40" cy="40" r="36" stroke="#334155" strokeWidth="6" fill="none" />
-
-          {/* Progress circle */}
           <circle
             cx="40"
             cy="40"
@@ -19,18 +20,13 @@ const SkillCard = ({ skill }) => {
             fill="none"
             strokeDasharray={`${(skill.percent / 100) * 226} 226`}
             strokeLinecap="round"
-            transform="rotate(-90 40 40)"
           />
         </svg>
-
-        {/* Icon */}
-        <i className={`${skill.icon} text-3xl text-violet-400 z-10`}></i>
+        <i className={`${skill.icon} absolute z-10 text-3xl`} aria-hidden="true" />
       </div>
-
-      {/* <i className={`${skill.icon} text-5xl mb-3`}></i> */}
-      <p className="font-medium">{skill.name}</p>
-      <span className="text-sm text-violet-400">{skill.percent}%</span>
-    </div>
+      <h3 className="text-sm font-medium leading-snug text-slate-100">{skill.name}</h3>
+      <span className="text-sm font-semibold text-violet-300">{skill.percent}%</span>
+    </article>
   );
 };
 

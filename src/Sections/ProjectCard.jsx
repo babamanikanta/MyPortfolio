@@ -1,42 +1,25 @@
 const ProjectCard = ({ data }) => {
   return (
-    <div className="w-full bg-slate-800 rounded-2xl p-5 flex flex-col gap-4 shadow-md hover:scale-105 transition">
-      {/* Image */}
-      <img
-        className="h-50 w-full object-cover rounded-xl"
-        src="https://images.unsplash.com/photo-1761839257961-4dce65b72d99?w=600"
-        alt="project"
-      />
-
-      <div>
-        {/* Title */}
-        <h1 className="text-xl font-semibold text-white">{data.title}</h1>
-        <button className="px-4 py-1   bg-black/60 rounded-full text-sm text-violet-400 hover:text-violet-300 transition">
-          <a target="_blank" href={data.links.github}>
-            live
-          </a>
-        </button>
+    <article className="flex h-full flex-col gap-5 rounded-2xl border border-slate-700 bg-slate-800 p-5 shadow-md transition duration-300 hover:-translate-y-1 hover:scale-[1.01] hover:border-violet-400/60 hover:shadow-lg hover:shadow-violet-950/30 sm:p-6">
+      <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
+        <h2 className="text-xl font-semibold leading-snug text-white">{data.title}</h2>
+        <time className="shrink-0 text-sm text-yellow-300">{data.date}</time>
       </div>
 
-      {/* Description */}
-      <p className="text-slate-300 text-sm">{data.description}</p>
-
-      {/* Points */}
-      <ul className="text-slate-300 text-sm space-y-1 list-disc list-inside">
-        {data.points.map((point, idx) => (
-          <li key={idx}>{point}</li>
-        ))}
-      </ul>
-
-      {/* Tools */}
-      <div className="flex flex-wrap gap-2 mt-2">
-        {data.tools.map((tool, idx) => (
-          <span key={idx} className="px-3 py-1 bg-black/60 text-xs rounded-full text-slate-200 gap-3">
+      <div className="flex flex-wrap gap-2">
+        {data.tools.map((tool) => (
+          <span key={tool} className="rounded-full bg-slate-900 px-3 py-1 text-xs text-violet-200">
             {tool}
           </span>
         ))}
       </div>
-    </div>
+
+      <ul className="list-disc space-y-2 pl-5 text-sm leading-relaxed text-slate-300 marker:text-violet-400">
+        {data.points.map((point) => (
+          <li key={point}>{point}</li>
+        ))}
+      </ul>
+    </article>
   );
 };
 

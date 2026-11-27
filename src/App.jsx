@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { Routes, Route } from "react-router-dom";
 import Navbar from "./Components/Navbar";
 
@@ -10,6 +11,16 @@ import Contact from "./Sections/Contact";
 import AllSkills from "./Sections/AllSkills";
 
 function App() {
+  useEffect(() => {
+    if (window.location.hash) {
+      window.history.replaceState(
+        window.history.state,
+        "",
+        `${window.location.pathname}${window.location.search}`,
+      );
+    }
+  }, []);
+
   return (
     <>
       <Navbar className="bg-slate-900" />

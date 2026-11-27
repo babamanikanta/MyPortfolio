@@ -1,9 +1,15 @@
 #root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
 }
+
+html,
+body {
+  background-color: #0f172a;
+}
+
 
 .logo {
   height: 6em;
@@ -39,4 +45,38 @@
 
 .read-the-docs {
   color: #888;
+}
+
+@media print {
+  body,
+  #root,
+  #root > * {
+    background: #fff !important;
+    color: #111827 !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    background-color: transparent !important;
+    border-color: #d1d5db !important;
+    box-shadow: none !important;
+    color: #111827 !important;
+  }
+
+  nav,
+  button,
+  a[href^="#"] {
+    display: none !important;
+  }
+
+  section {
+    min-height: 0 !important;
+    break-inside: auto;
+    padding: 1.25rem !important;
+  }
+
+  article {
+    break-inside: avoid;
+  }
 }
